@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CPIT-405 Lab 03 - CSS Structure and Properties</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Lab 03: CSS Structure and Properties</h1>
+    <p>Mohammed Aldhani &mdash; 2336374</p>
+
+    <!-- ================= Question 1 ================= -->
+    <h2>Question 1: Image border</h2>
+    <div class="image-preview">
+        <img src='https://cpit405.gitlab.io/images/KAU_logo.png' alt="KAU logo">
+    </div>
+<pre><code>.image-preview img {
+    border-width: 30px;
+    border-style: solid;
+    border-color: skyblue lightpink lightgreen #ffefd5; /* top right bottom left */
+}</code></pre>
+
+    <!-- ================= Question 2 ================= -->
+    <h2>Question 2: Selector priority</h2>
+
+    <!-- Live demo of the given code (hover over "Every" to see it turn blue) -->
+    <div id="header">
+        <span class="myclass1">Every</span>
+        <span class="myclass2">one can</span>
+        <span class="myclass3">success.</span>
+    </div>
+    <p> One machine can do the work of fifty ordinary men.
+        <span class="myclass4">No machine can do the work of one extraordinary man.</span>
+    </p>
+
+    <table>
+        <thead>
+            <tr>
+                <th></th>
+                <th>color</th>
+                <th>color when mouse over</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>span.myclass1</strong></td>
+                <td>pink</td>
+                <td>blue</td>
+            </tr>
+            <tr>
+                <td><strong>span.myclass2</strong></td>
+                <td>pink</td>
+                <td>pink</td>
+            </tr>
+            <tr>
+                <td><strong>span.myclass3</strong></td>
+                <td>orange</td>
+                <td>orange</td>
+            </tr>
+            <tr>
+                <td><strong>span.myclass4</strong></td>
+                <td>red</td>
+                <td>red</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
